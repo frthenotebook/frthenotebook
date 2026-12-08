@@ -1,4 +1,8 @@
-## Hi there 👋
+> Purely for hobbyist projects that may or may not tie into fandom stuff. Managed and updated by @frtheatelier.
+
+🔭 Working on: **Final exams**, but might try my hand at AO3 site skins
+
+📫 Where to reach me: For purely fandom stuff, tumblr asks works best. Email me at [frtheatelier@gmail.com](mailto:frtheatelier@gmail.com) otherwise.
 
 <!--
 **frthenotebook/frthenotebook** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
